@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Mirrormere",
+  "version": "0.4.1",
+  "default_locale": "en",
+  "description": "__MSG_description__",
+  "minimum_chrome_version": "140",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtPTcc+8WeYUMgAevYx+ZW8E6Aj8dD1yAhYOnGzMQFrJ3M95ZXt/KurLUhbG2ILo5PCpMiMpgtGuVILbAe9qtg7pEwcow4Tz4HeswtUMYWaTVxTjKMAhHAM1d53K0sQvzndHf0H0B9Oh/km1wqIYUxU5qCb0xRJ79LdF0RvweUdX8P2AjV1Ypd+ydjSq6JsMYIZFNrq85xkg2U3gIgoLDd2HRx5cEQvduzHhg/nq4b+aiulw6jTCEZFoH4YUc4rJ8qhfLD7aIxpEf8CNSAMQ2+Or4Mm7JbrwgZvU9ULLhYugbd8F47mk03HiMTuPSNd9EkcixVeS0As7ZonE5TwE8qQIDAQAB",
+  "permissions": ["tabCapture", "offscreen", "nativeMessaging", "activeTab", "scripting", "storage", "power", "webRequest", "contextMenus"],
+  "optional_permissions": ["alarms"],
+  "optional_host_permissions": ["*://*/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "icons": { "16": "icons/idle-16.png", "32": "icons/idle-32.png", "48": "icons/idle-48.png", "128": "icons/idle-128.png" },
+  "action": {
+    "default_title": "__MSG_idleTitle__",
+    "default_icon": { "16": "icons/idle-16.png", "32": "icons/idle-32.png", "48": "icons/idle-48.png", "128": "icons/idle-128.png" }
+  }
+}

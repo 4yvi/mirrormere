@@ -1,0 +1,332 @@
+{
+  "description": {
+    "message": "Показывает видео из вкладки Chrome на телевизоре, со звуком, по домашней сети."
+  },
+  "idleTitle": {
+    "message": "Показать вкладку на телевизоре"
+  },
+  "modeStream": {
+    "message": "Поток"
+  },
+  "modeVideo": {
+    "message": "Видео"
+  },
+  "modeTab": {
+    "message": "Вкладка"
+  },
+  "modeRefused": {
+    "message": "не «$1»: $2"
+  },
+  "preparing": {
+    "message": "Готовлю показ"
+  },
+  "resuming": {
+    "message": "Продолжаю показ"
+  },
+  "paused": {
+    "message": "Пауза. Нажми, чтобы продолжить. Чтобы закончить показ, закрой вкладку"
+  },
+  "pausedBecause": {
+    "message": "Пауза: $1. Нажми, чтобы продолжить. Чтобы закончить показ, закрой вкладку"
+  },
+  "opening": {
+    "message": "Открываю поток, $1"
+  },
+  "streamFailed": {
+    "message": "Поток не пошёл: $1. Перехожу на другой способ"
+  },
+  "playing": {
+    "message": "Идёт на телевизоре $1. $2. Нажми, чтобы остановить"
+  },
+  "waking": {
+    "message": "Жду телевизор: включаю его"
+  },
+  "waiting": {
+    "message": "Жду телевизор: включи его пультом"
+  },
+  "connecting": {
+    "message": "Подключаюсь к телевизору"
+  },
+  "endedOff": {
+    "message": "Показать вкладку на телевизоре. Прошлый показ закончен: телевизор выключен"
+  },
+  "endedVideo": {
+    "message": "Показать вкладку на телевизоре. Прошлый показ закончен: видео закончилось"
+  },
+  "error": {
+    "message": "Ошибка: $1"
+  },
+  "captureBroke": {
+    "message": "захват вкладки прервался"
+  },
+  "helperGone": {
+    "message": "помощник отключился"
+  },
+  "pageClosed": {
+    "message": "на страницу не пускают: $1"
+  },
+  "menuThisSite": {
+    "message": "Искать поток на этом сайте"
+  },
+  "menuSite": {
+    "message": "Искать поток на $1"
+  },
+  "siteNotAdded": {
+    "message": "Сайт не добавлен: $1"
+  },
+  "accessDenied": {
+    "message": "доступ не выдан"
+  },
+  "siteIsInternal": {
+    "message": "Это служебная страница, потока на ней нет"
+  },
+  "siteIsYouTube": {
+    "message": "YouTube поток не отдаёт, добавлять его не нужно"
+  },
+  "siteAddedButFrame": {
+    "message": "Сайт добавлен, но плеер вставлен с $1: в меню значка нажми ещё «Искать поток на $1»"
+  },
+  "siteAdded": {
+    "message": "Сайт добавлен. Обнови страницу, включи видео и нажми на значок"
+  },
+  "notSite": {
+    "message": "это не сайт"
+  },
+  "youTubeNoStream": {
+    "message": "YouTube поток не отдаёт"
+  },
+  "noSiteAccess": {
+    "message": "нет доступа к сайту, выдать его можно правым кликом по значку"
+  },
+  "videoInFrame": {
+    "message": "видео вставлено с $1, добавь и его правым кликом по значку"
+  },
+  "noPlayingVideo": {
+    "message": "не вижу играющего видео"
+  },
+  "videoProtected": {
+    "message": "видео защищено"
+  },
+  "siteUsesDash": {
+    "message": "сайт отдаёт видео в DASH"
+  },
+  "streamNotSeen": {
+    "message": "поток не найден, обнови страницу и попробуй ещё раз"
+  },
+  "videoForeign": {
+    "message": "видео вставлено с $1, доступа к нему нет"
+  },
+  "videoUnreadable": {
+    "message": "видео с другого сервера, читать его сайт не разрешает"
+  },
+  "frameUnreadable": {
+    "message": "кадр не читается: $1"
+  },
+  "pageEncoder": {
+    "message": "сжатие на странице: $1"
+  },
+  "videoGone": {
+    "message": "видео исчезло со страницы"
+  },
+  "noFrames": {
+    "message": "Chrome не отдаёт кадры видео"
+  },
+  "pageBusy": {
+    "message": "страница занята, теряется $1 % кадров"
+  },
+  "framesUndecodable": {
+    "message": "кадры не распаковываются: $1"
+  },
+  "pageLeft": {
+    "message": "страница закрылась или сменилась"
+  },
+  "tabCapture": {
+    "message": "захват вкладки: $1"
+  },
+  "encoding": {
+    "message": "сжатие: $1"
+  },
+  "noHelperLink": {
+    "message": "нет связи с помощником"
+  },
+  "helperClosed": {
+    "message": "помощник закрыл соединение"
+  },
+  "videoEncoder": {
+    "message": "кодировщик видео: $1"
+  },
+  "audioEncoder": {
+    "message": "кодировщик звука: $1"
+  },
+  "tabFrames": {
+    "message": "кадры вкладки: $1"
+  },
+  "detail": {
+    "message": "$1"
+  },
+  "noNetwork": {
+    "message": "Mac не подключён к домашней сети"
+  },
+  "notHome": {
+    "message": "телевизор не в той же сети, что Mac"
+  },
+  "searchBlocked": {
+    "message": "запрос в сеть не ушёл. Разреши Chrome доступ к локальной сети в настройках macOS"
+  },
+  "badTVAddress": {
+    "message": "неверный адрес телевизора"
+  },
+  "otherDevice": {
+    "message": "по адресу телевизора отвечает другое устройство. Выбери телевизор заново в настройках"
+  },
+  "tvOff": {
+    "message": "телевизор выключен"
+  },
+  "tvNotOn": {
+    "message": "телевизор не включился"
+  },
+  "tvSilent": {
+    "message": "телевизор не ответил"
+  },
+  "tvDidNotStart": {
+    "message": "телевизор не начал показ"
+  },
+  "tvShowsNothing": {
+    "message": "телевизор не показывает этот поток"
+  },
+  "playerSilent": {
+    "message": "плеер телевизора не отвечает"
+  },
+  "playerForeign": {
+    "message": "плеер указал чужой адрес управления"
+  },
+  "playerGarbled": {
+    "message": "$1: непонятный ответ"
+  },
+  "playerRefused": {
+    "message": "телевизор отказал, HTTP $1 $2"
+  },
+  "noAVTransport": {
+    "message": "у этого устройства нет плеера, которым можно управлять"
+  },
+  "extensionGone": {
+    "message": "расширение отключилось"
+  },
+  "noMedia": {
+    "message": "расширение не прислало видео и звук"
+  },
+  "noFfmpeg": {
+    "message": "рядом с помощником нет ffmpeg"
+  },
+  "streamNotFound": {
+    "message": "поток не найден"
+  },
+  "otherVideo": {
+    "message": "найденный поток не от этого видео"
+  },
+  "videoEncrypted": {
+    "message": "видео зашифровано"
+  },
+  "noVariant": {
+    "message": "нет подходящего варианта H.264 и AAC до 1080p60"
+  },
+  "notPlaylist": {
+    "message": "сервер вернул не плейлист"
+  },
+  "badPlaylistAddress": {
+    "message": "неверный адрес в плейлисте"
+  },
+  "emptyPlaylist": {
+    "message": "пустой плейлист"
+  },
+  "playlistNotLoaded": {
+    "message": "плейлист не загрузился"
+  },
+  "unknownQuality": {
+    "message": "не удалось узнать качество в плеере"
+  },
+  "notInternet": {
+    "message": "адрес не из интернета"
+  },
+  "badVideoAddress": {
+    "message": "неверный адрес видео"
+  },
+  "videoServerSilent": {
+    "message": "сервер видео не ответил"
+  },
+  "videoServerRefused": {
+    "message": "сервер видео отказал, HTTP $1"
+  },
+  "videoServerNoVideo": {
+    "message": "сервер не отдал видео помощнику"
+  },
+  "videoServerStopped": {
+    "message": "сервер перестал отдавать видео"
+  },
+  "noVideoOrAudio": {
+    "message": "в потоке нет видео или звука"
+  },
+  "ffmpegFailed": {
+    "message": "ffmpeg не запустился"
+  },
+  "optionsTitle": {
+    "message": "Настройки Mirrormere"
+  },
+  "optionsIntro": {
+    "message": "Выбери телевизор. Потом открой вкладку с видео и нажми на значок Mirrormere."
+  },
+  "optionsTVs": {
+    "message": "Телевизоры в твоей сети"
+  },
+  "optionsSearch": {
+    "message": "Искать ещё раз"
+  },
+  "optionsSearching": {
+    "message": "Ищу, это около 4 секунд"
+  },
+  "optionsNothing": {
+    "message": "Телевизоров не видно. Включи телевизор и проверь, что он в той же сети, что Mac. macOS может спросить, пускать ли Chrome в локальную сеть: разреши."
+  },
+  "optionsFailed": {
+    "message": "Поиск не удался: $1"
+  },
+  "optionsSelected": {
+    "message": "Выбран"
+  },
+  "optionsForget": {
+    "message": "Забыть"
+  },
+  "optionsNotSeen": {
+    "message": "Сейчас не отвечает, возможно, выключен"
+  },
+  "optionsNoMAC": {
+    "message": "Включать его сам пока не могу: в первый раз включи телевизор пультом"
+  },
+  "optionsManual": {
+    "message": "Ввести IP-адрес"
+  },
+  "optionsManualHint": {
+    "message": "Он есть в настройках сети телевизора."
+  },
+  "optionsCheck": {
+    "message": "Проверить и выбрать"
+  },
+  "optionsBadIP": {
+    "message": "Это не адрес домашней сети. Он выглядит так: 192.168.1.50"
+  },
+  "optionsNoAnswer": {
+    "message": "По адресу $1 плеер не отвечает. Если телевизор выключен, его всё равно можно выбрать."
+  },
+  "optionsSelectAnyway": {
+    "message": "Всё равно выбрать"
+  },
+  "optionsNoHelper": {
+    "message": "Помощник не установлен. Без него Chrome не достучится до телевизора. Запусти ./install.sh в папке Mirrormere и нажми «Искать ещё раз»."
+  },
+  "optionsOldHelper": {
+    "message": "Помощник не отвечает, возможно, он старой версии. Запусти ./install.sh в папке Mirrormere и нажми «Искать ещё раз»."
+  },
+  "optionsHelperFailed": {
+    "message": "Помощник не запустился: $1"
+  }
+}

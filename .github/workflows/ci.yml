@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: helper/go.mod
+          cache-dependency-path: helper/go.sum
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Vet
+        working-directory: helper
+        run: go vet ./...
+      - name: Test the helper
+        working-directory: helper
+        run: go test ./...
+      - name: Check the syntax of the extension
+        run: for file in ext/*.js; do node --check "$file" || exit 1; done
+      - name: Test the extension and compare the locales
+        run: node --test test/*.test.mjs

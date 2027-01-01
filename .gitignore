@@ -1,0 +1,5 @@
+.DS_Store
+helper/mirrormere-helper
+vendor/
+bin/
+dist/

@@ -1,0 +1,332 @@
+{
+  "description": {
+    "message": "Plays video from a Chrome tab on your TV, with sound, over your home network."
+  },
+  "idleTitle": {
+    "message": "Show this tab on the TV"
+  },
+  "modeStream": {
+    "message": "Stream"
+  },
+  "modeVideo": {
+    "message": "Video"
+  },
+  "modeTab": {
+    "message": "Tab"
+  },
+  "modeRefused": {
+    "message": "not “$1”: $2"
+  },
+  "preparing": {
+    "message": "Getting ready"
+  },
+  "resuming": {
+    "message": "Resuming"
+  },
+  "paused": {
+    "message": "Paused. Click to resume. To stop, close the tab"
+  },
+  "pausedBecause": {
+    "message": "Paused: $1. Click to resume. To stop, close the tab"
+  },
+  "opening": {
+    "message": "Opening the stream, $1"
+  },
+  "streamFailed": {
+    "message": "The stream did not start: $1. Trying another way"
+  },
+  "playing": {
+    "message": "Playing on the TV $1. $2. Click to stop"
+  },
+  "waking": {
+    "message": "Waiting for the TV: turning it on"
+  },
+  "waiting": {
+    "message": "Waiting for the TV: turn it on with the remote"
+  },
+  "connecting": {
+    "message": "Connecting to the TV"
+  },
+  "endedOff": {
+    "message": "Show this tab on the TV. The last show ended: the TV was turned off"
+  },
+  "endedVideo": {
+    "message": "Show this tab on the TV. The last show ended: the video is over"
+  },
+  "error": {
+    "message": "Error: $1"
+  },
+  "captureBroke": {
+    "message": "tab capture stopped"
+  },
+  "helperGone": {
+    "message": "the helper has quit"
+  },
+  "pageClosed": {
+    "message": "no access to the page: $1"
+  },
+  "menuThisSite": {
+    "message": "Look for a stream on this site"
+  },
+  "menuSite": {
+    "message": "Look for a stream on $1"
+  },
+  "siteNotAdded": {
+    "message": "Site not added: $1"
+  },
+  "accessDenied": {
+    "message": "access was not granted"
+  },
+  "siteIsInternal": {
+    "message": "This is a browser page, there is no stream on it"
+  },
+  "siteIsYouTube": {
+    "message": "YouTube does not give out its stream, no need to add it"
+  },
+  "siteAddedButFrame": {
+    "message": "Site added, but the player comes from $1: open the icon menu and click “Look for a stream on $1” too"
+  },
+  "siteAdded": {
+    "message": "Site added. Reload the page, start the video and click the icon"
+  },
+  "notSite": {
+    "message": "this is not a website"
+  },
+  "youTubeNoStream": {
+    "message": "YouTube does not give out its stream"
+  },
+  "noSiteAccess": {
+    "message": "no access to the site, right-click the icon to grant it"
+  },
+  "videoInFrame": {
+    "message": "the video comes from $1, right-click the icon to add it too"
+  },
+  "noPlayingVideo": {
+    "message": "no playing video found"
+  },
+  "videoProtected": {
+    "message": "the video is protected"
+  },
+  "siteUsesDash": {
+    "message": "the site uses DASH"
+  },
+  "streamNotSeen": {
+    "message": "no stream found, reload the page and try again"
+  },
+  "videoForeign": {
+    "message": "the video comes from $1, no access to it"
+  },
+  "videoUnreadable": {
+    "message": "the video is on another server that does not allow reading it"
+  },
+  "frameUnreadable": {
+    "message": "cannot read a frame: $1"
+  },
+  "pageEncoder": {
+    "message": "encoding on the page: $1"
+  },
+  "videoGone": {
+    "message": "the video is gone from the page"
+  },
+  "noFrames": {
+    "message": "Chrome gives no video frames"
+  },
+  "pageBusy": {
+    "message": "the page is busy, $1% of frames are lost"
+  },
+  "framesUndecodable": {
+    "message": "cannot decode frames: $1"
+  },
+  "pageLeft": {
+    "message": "the page was closed or changed"
+  },
+  "tabCapture": {
+    "message": "tab capture: $1"
+  },
+  "encoding": {
+    "message": "encoding: $1"
+  },
+  "noHelperLink": {
+    "message": "no connection to the helper"
+  },
+  "helperClosed": {
+    "message": "the helper closed the connection"
+  },
+  "videoEncoder": {
+    "message": "video encoder: $1"
+  },
+  "audioEncoder": {
+    "message": "audio encoder: $1"
+  },
+  "tabFrames": {
+    "message": "tab frames: $1"
+  },
+  "detail": {
+    "message": "$1"
+  },
+  "noNetwork": {
+    "message": "this Mac is not connected to a home network"
+  },
+  "notHome": {
+    "message": "the TV is not on the same network as this Mac"
+  },
+  "searchBlocked": {
+    "message": "the search request could not be sent. Allow Chrome to access the local network in macOS settings"
+  },
+  "badTVAddress": {
+    "message": "wrong TV address"
+  },
+  "otherDevice": {
+    "message": "another device answers at the address of the TV. Select the TV again in the settings"
+  },
+  "tvOff": {
+    "message": "the TV was turned off"
+  },
+  "tvNotOn": {
+    "message": "the TV did not turn on"
+  },
+  "tvSilent": {
+    "message": "the TV did not answer"
+  },
+  "tvDidNotStart": {
+    "message": "the TV did not start playing"
+  },
+  "tvShowsNothing": {
+    "message": "the TV does not play this stream"
+  },
+  "playerSilent": {
+    "message": "the TV player does not answer"
+  },
+  "playerForeign": {
+    "message": "the player gave someone else’s control address"
+  },
+  "playerGarbled": {
+    "message": "$1: unclear answer"
+  },
+  "playerRefused": {
+    "message": "the TV refused, HTTP $1 $2"
+  },
+  "noAVTransport": {
+    "message": "this device has no player to control"
+  },
+  "extensionGone": {
+    "message": "the extension disconnected"
+  },
+  "noMedia": {
+    "message": "the extension sent no video or sound"
+  },
+  "noFfmpeg": {
+    "message": "ffmpeg is not installed next to the helper"
+  },
+  "streamNotFound": {
+    "message": "no stream found"
+  },
+  "otherVideo": {
+    "message": "the stream found belongs to another video"
+  },
+  "videoEncrypted": {
+    "message": "the video is encrypted"
+  },
+  "noVariant": {
+    "message": "no H.264 and AAC version up to 1080p60"
+  },
+  "notPlaylist": {
+    "message": "the server did not return a playlist"
+  },
+  "badPlaylistAddress": {
+    "message": "wrong address in the playlist"
+  },
+  "emptyPlaylist": {
+    "message": "the playlist is empty"
+  },
+  "playlistNotLoaded": {
+    "message": "the playlist did not load"
+  },
+  "unknownQuality": {
+    "message": "cannot tell the quality the player uses"
+  },
+  "notInternet": {
+    "message": "the address is not on the internet"
+  },
+  "badVideoAddress": {
+    "message": "wrong video address"
+  },
+  "videoServerSilent": {
+    "message": "the video server did not answer"
+  },
+  "videoServerRefused": {
+    "message": "the video server refused, HTTP $1"
+  },
+  "videoServerNoVideo": {
+    "message": "the server did not give the video to the helper"
+  },
+  "videoServerStopped": {
+    "message": "the server stopped sending the video"
+  },
+  "noVideoOrAudio": {
+    "message": "the stream has no video or no sound"
+  },
+  "ffmpegFailed": {
+    "message": "ffmpeg did not start"
+  },
+  "optionsTitle": {
+    "message": "Mirrormere settings"
+  },
+  "optionsIntro": {
+    "message": "Choose the TV. Then open a tab with a video and click the Mirrormere icon."
+  },
+  "optionsTVs": {
+    "message": "TVs on your network"
+  },
+  "optionsSearch": {
+    "message": "Search again"
+  },
+  "optionsSearching": {
+    "message": "Searching, about 4 seconds"
+  },
+  "optionsNothing": {
+    "message": "No TVs found. Turn the TV on and check that it is on the same network as this Mac. macOS may also ask to let Chrome access the local network: allow it."
+  },
+  "optionsFailed": {
+    "message": "The search failed: $1"
+  },
+  "optionsSelected": {
+    "message": "Selected"
+  },
+  "optionsForget": {
+    "message": "Forget"
+  },
+  "optionsNotSeen": {
+    "message": "Does not answer now, it may be turned off"
+  },
+  "optionsNoMAC": {
+    "message": "Cannot be turned on from here yet: start the first show with the TV on"
+  },
+  "optionsManual": {
+    "message": "Enter the IP address"
+  },
+  "optionsManualHint": {
+    "message": "It is in the network settings of the TV."
+  },
+  "optionsCheck": {
+    "message": "Check and select"
+  },
+  "optionsBadIP": {
+    "message": "This is not a home network address. It looks like 192.168.1.50"
+  },
+  "optionsNoAnswer": {
+    "message": "No player answers at $1. If the TV is off, you can still select it."
+  },
+  "optionsSelectAnyway": {
+    "message": "Select anyway"
+  },
+  "optionsNoHelper": {
+    "message": "The helper is not installed. Without it Chrome cannot reach the TV. Run ./install.sh in the Mirrormere folder, then click “Search again”."
+  },
+  "optionsOldHelper": {
+    "message": "The helper does not answer, it may be an old version. Run ./install.sh in the Mirrormere folder, then click “Search again”."
+  },
+  "optionsHelperFailed": {
+    "message": "The helper did not start: $1"
+  }
+}
